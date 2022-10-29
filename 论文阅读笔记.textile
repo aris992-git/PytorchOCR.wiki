@@ -1,0 +1,3 @@
+
+2022.10.29-2015CVPR-FaceNet: A Unified Embedding for Face Recognition and Clustering
+背景问题：人脸识别/验证/聚类没有同意的特征映射方法
